@@ -30,7 +30,7 @@ docker compose up --build -d
 ```
 The option `--build` build images before starting the containers.
 The option `-d` stands for `--detach` that allows you to run the container in background
-you can see more on [docker compose up here](https://docs.docker.com/engine/reference/commandline/compose_up/.
+you can see more on [docker compose up here](https://docs.docker.com/engine/reference/commandline/compose_up/).
 
 # Environment variables
 - APP_NAME: Define the name of your application
