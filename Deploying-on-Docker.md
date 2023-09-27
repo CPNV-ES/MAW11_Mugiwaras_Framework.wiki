@@ -22,7 +22,7 @@ The option `-b` stands for `--branch` that specifies the branch to clone.
 ## Building the image
 In this project, there is a Dockerfile to build a tweaked PHP web server that also install composer and all the project dependencies.
 
-Before creating the container, you have to copy the file `.env.example` to a `.env` file. This file contains all the environment variables needed for the creation of the containers. You can find a definition of all the [env variables here]()
+Before creating the container, you have to copy the file `.env.example` to a `.env` file. This file contains all the environment variables needed for the creation of the containers. You can find a definition of all the [env variables here](https://github.com/CPNV-ES/MAW11_Mugiwaras_Framework/wiki/Deploying-on-Docker#environment-variables)
 
 Fortunately, you are not forced to build the image separately. You can just open your terminal at the root of the repository and run the following command:
 ```
