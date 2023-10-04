@@ -32,6 +32,15 @@ The option `--build` build images before starting the containers.
 The option `-d` stands for `--detach` that allows you to run the container in background
 you can see more on [docker compose up here](https://docs.docker.com/engine/reference/commandline/compose_up/).
 
+## Initializing a database
+To initialize a database on the first start of the container, we're using the mysql image `docker-entrypoint-initdb.d` see more on the [official mysql image page](https://hub.docker.com/_/mysql).
+
+As `app/database` should contain all the MySQL scripts to create the database tables, you want to insert all your script there. We **highly recommend** you to name your file after a **sorted name order** because these initialization files will be executed in sorted name order as defined by the current locale. So you should be sure that the order of execution is correct.
+
+Once your scripts are in the database folder and in the right order, you can create your containers with a simple `docker compose up`.
+
+> **Warning**: scripts in /docker-entrypoint-initdb.d are only run if you start the container with a data directory that is empty; any pre-existing database will be left untouched on container startup. One common problem is that if one of your /docker-entrypoint-initdb.d scripts fails (which will cause the entrypoint script to exit) and your orchestrator restarts the container with the already initialized data directory, it will not continue on with your scripts
+
 # Environment variables
 - APP_NAME: Define the name of your application
 - APP_HOST: Define the ip address on which the app is running
