@@ -3,7 +3,7 @@
 <br />
 <div align="center">
 
-  <h3 align="center">MAW11_MUGIWARAS</h3>
+  <h1 align="center">MAW11_MUGIWARAS</h1>
 
   <p align="center">
     An awesome framework to create a website !
