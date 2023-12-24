@@ -84,14 +84,19 @@ composer update
 
 3. All done, you can now use the framework as you wish !
 
-1. Clone the repo
+#### Working as a contributor
 
-    ```shell
-    git clone https://github.com/CPNV-ES/MAW11_Mugiwaras
-    ```
+1. Clone the repository.
+```shell
+git clone https://github.com/CPNV-ES/MAW11_Mugiwaras_Framework
+```
 
-2. Install the project dependencies
+2. install the dependencies with composer
 
-    ```shell
-    composer install
-    ```
+```shell
+composer install
+```
+
+3. copy the .env.example or set the required environment variables.
+
+4. You are all set! You can now work with the framework.
