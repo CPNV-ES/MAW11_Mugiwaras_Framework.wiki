@@ -39,7 +39,7 @@ This is a php web framework that uses the MVC pattern. It is a project for the W
 
 ## Prerequisites
 
-* PHP 8.2.9 (NTS)
+* PHP 8.2.9 (TS)
 * xdebug 3.2.2
 * composer 2.6.2
 
@@ -47,7 +47,7 @@ This is a php web framework that uses the MVC pattern. It is a project for the W
 
 #### PHP
 
-> Use your favourite package manager to install PHP 8.2.9 (NTS). Or follow this [link](https://www.php.net/manual/install.php) that redirects to the official PHP download page.
+> Use your favourite package manager to install PHP 8.2.9 (TS). Or follow this [link](https://www.php.net/manual/install.php) that redirects to the official PHP download page.
 
 #### xdebug
 
@@ -59,6 +59,30 @@ This is a php web framework that uses the MVC pattern. It is a project for the W
 
 <!-- The following installation procedure is not valid.  -->
 ### Installation
+
+#### Installing as a composer package
+
+1. add the repository to your composer.json
+```json
+{
+  "require": {
+      "mugiwaras/framework": "dev-main"
+    },
+  "repositories": [
+    {
+      type": "vcs",
+      url": "https://github.com/CPNV-ES/MAW11_Mugiwaras_Framework"
+    }
+  ]
+}
+```
+
+2. then use composer to install the package
+```shell
+composer update 
+```
+
+3. All done, you can now use the framework as you wish !
 
 1. Clone the repo
 
